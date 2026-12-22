@@ -22,7 +22,7 @@ a {
 .parent-1,
 .parent-2 {
   min-height: 100vh;
-  min-height: 100svh;
+  min-height: 100vh;
   background-position: center;
   background-size: cover;
   padding-top: 10px;
